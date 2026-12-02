@@ -16,6 +16,7 @@ One home for everything I'm learning across every platform — study guides, not
 
 | Date | Course | Platform |
 |---|---|---|
+| 2026-12 | [Google AI Professional Certificate](https://coursera.org/verify/professional-cert/K08BWGO5NXNR) (8 courses) | Coursera |
 | 2026-08 | Introduction to Career Skills in Software Development | LinkedIn Learning |
 
 ## How this works
