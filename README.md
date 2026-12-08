@@ -17,6 +17,7 @@ One home for everything I'm learning across every platform — study guides, not
 | Date | Course | Platform |
 |---|---|---|
 | 2026-12 | [Google AI Professional Certificate](https://coursera.org/verify/professional-cert/K08BWGO5NXNR) (8 courses) | Coursera |
+| 2026-12 | [Data Analytics Certificate](https://www.credly.com/badges/ad6e1a08-bfe4-448f-8a6f-b5a47435a8c8/public_url) (SQL, Python, Tableau) | LaGuardia Community College, CUNY |
 | 2026-08 | Introduction to Career Skills in Software Development | LinkedIn Learning |
 
 ## How this works
