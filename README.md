@@ -17,6 +17,11 @@ One home for everything I'm learning across every platform — study guides, not
 | Date | Course | Platform |
 |---|---|---|
 | 2026-12 | [Google AI Professional Certificate](https://coursera.org/verify/professional-cert/K08BWGO5NXNR) (8 courses) | Coursera |
+| 2026-12 | [IBM Data Analysis and Visualization Foundations Specialization](https://coursera.org/verify/specialization/XWK3GY3V5DJV) | Coursera |
+| 2026-12 | [Google People Management Essentials Specialization](https://coursera.org/verify/specialization/63HFOWIH014E) | Coursera |
+| 2026-12 | [The Basics of Google Cloud Compute Skill Badge](https://www.credly.com/badges/2405d78b-e3e0-4029-95d0-69502d21bc14/public_url) | Google Cloud |
+| 2026-11 | [Google Data Analytics Professional Certificate](https://coursera.org/verify/professional-cert/KQZ69W4Y6Z4G) | Coursera |
+| 2026-11 | [Google Data-Driven Decision Making Professional Certificate](https://coursera.org/verify/specialization/41P0OJXK8WMS) | Coursera |
 | 2026-11 | [Data Analytics Certificate](https://www.credly.com/badges/ad6e1a08-bfe4-448f-8a6f-b5a47435a8c8/public_url) (SQL, Python, Tableau) | LaGuardia Community College, CUNY |
 | 2026-08 | Introduction to Career Skills in Software Development | LinkedIn Learning |
 
@@ -25,5 +30,3 @@ One home for everything I'm learning across every platform — study guides, not
 Every course gets one study guide (see [_templates/study-guide.md](_templates/study-guide.md)):
 key concepts in plain English, a "teach it to a friend" summary, flashcard questions
 for self-quizzing, and the certificate link when finished.
-
-*Maintained as part of my Pursuit fellowship journey.*
