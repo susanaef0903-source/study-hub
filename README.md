@@ -12,6 +12,18 @@ One home for everything I'm learning across every platform — study guides, not
 | Kaggle | [kaggle/](kaggle/) | Hands-on data science & notebooks |
 | Handshake Projects | [handshake-projects/](handshake-projects/) | Employer project prep & write-ups |
 
+## Gemini Prompt Router
+
+I used Python, Gemini Decisions and Google Cloud API Gateway. The same SQL prompt went to Flash Lite at 30% and Neon at 85%. Both SQL responses were truncated, so I evaluated routing separately from answer quality.
+
+[GitHub project](https://github.com/susanaef0903-source/gemini-prompt-router)
+
+## Garden Agent
+
+The agent completed Helios 3 autonomously. With guided assistance on other levels, the four scores totaled 6,366 points. I used saved moves to recover from a restart.
+
+[GitHub project](https://github.com/susanaef0903-source/garden-agent)
+
 ## The Vendor Problem
 
 **Google Data Analytics capstone | November 2026**
