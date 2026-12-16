@@ -12,6 +12,14 @@ One home for everything I'm learning across every platform — study guides, not
 | Kaggle | [kaggle/](kaggle/) | Hands-on data science & notebooks |
 | Handshake Projects | [handshake-projects/](handshake-projects/) | Employer project prep & write-ups |
 
+## The Vendor Problem
+
+**Google Data Analytics capstone | November 2026**
+
+I used Python and pandas to analyze 8,091 healthcare data breaches. Outside vendors were involved in 30% of breaches but accounted for 55.5% of people affected. I recommended stronger security requirements in vendor contracts.
+
+[GitHub project](https://github.com/susanaef0903-source/VendorProblemCapstone) | [Kaggle notebook](https://www.kaggle.com/code/suesue88/vendor-problem-analysis)
+
 ## Certificates Earned
 
 | Date | Course | Platform |
