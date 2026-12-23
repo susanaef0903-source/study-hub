@@ -12,6 +12,10 @@ One home for everything I'm learning across every platform — study guides, not
 | Kaggle | [kaggle/](kaggle/) | Hands-on data science & notebooks |
 | Handshake Projects | [handshake-projects/](handshake-projects/) | Employer project prep & write-ups |
 
+## Mona’s Bookmark Manager
+
+Completed all five steps of [GitHub Skills’ Idea to Merge with the Copilot App](https://github.com/susanaef0903-source/skills-idea-to-merge-with-the-copilot-app).
+
 ## Gemini Prompt Router
 
 I used Python, Gemini Decisions and Google Cloud API Gateway. The same SQL prompt went to Flash Lite at 30% and Neon at 85%. Both SQL responses were truncated, so I evaluated routing separately from answer quality.
